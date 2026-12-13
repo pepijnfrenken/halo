@@ -34,6 +34,7 @@ Needs 1 H200 GPU (about 27 minutes; runs cleanly on Halo 1.3.1 with no installs 
 ## What it builds on
 
 - [whitecircle/halo](https://github.com/whitecircle/halo) 1.3.1 (training framework)
+- [MELD v2](https://arxiv.org/abs/2605.06903) (multi-anchor style-space and Top-Quantile Mean head design)
 - [Qwen/Qwen3-8B-Base](https://huggingface.co/Qwen/Qwen3-8B-Base) (base model, Apache-2.0)
 - [RAID](https://github.com/liamdugan/raid) (Dugan et al., ACL 2024, MIT, evaluation data and baseline)
 

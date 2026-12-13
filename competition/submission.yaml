@@ -91,7 +91,7 @@ finetune:
 
 partner:
   used: "Modal (serverless GPU): all post-training, vLLM corpus generation, and scoring on serverless GPUs. Halo 1.3.1 on one H200 trained v53-halo-8b-s17 in 25,794 s (7.16 GPU-hours); one H100 trained the 4B sibling in the same recipe. Total Modal spend for 2026-12-04 to 2026-12-13 was $230.51 across 138 app instances ($42.32 for the 8B winner, $30.00 for the 4B sibling, $50.18 lost to two 8B seeds killed at 62% by the spend limit). Persistent volume 'argos' held corpora and checkpoints. Lovable (100 credits budget): built and hosts the public interactive demo and technical writeup frontend, calling the Hugging Face ZeroGPU Space (/score) directly from the visitor's browser via @gradio/client; no model inference runs on Lovable."
-  url: ""              # the demo Space (TASK-5)
+  url: "https://argos-detection.lovable.app/"
   video: ""
 
 final_review: false
@@ -99,17 +99,16 @@ final_review: false
 trajectories: []
 builds_on:
   - "whitecircle/halo 1.3.1 - the training framework this post-trains with"
+  - "MELD v2 (arXiv:2605.06903) - multi-anchor style-space and Top-Quantile Mean head design"
   - "RAID benchmark (Dugan et al., ACL 2024, MIT) - evaluation data and baseline"
   - "Qwen3-8B-Base (Qwen team, Apache-2.0) - the base model"
 
-writeup: ""            # BLOCKED: the HF Space writeup (TASK-5)
+writeup: "https://argos-detection.lovable.app/"
 
 artifacts:
   - "results/v53-verified-results.md"
-  - "runs/_pull/v53-halo-8b-s17/train_log.json"
-  - "runs/_pull/v53-halo-8b-s17/run.log"
-  - "runs/_pull/v53-halo-8b-s17/evals/"
-  - "runs/_pull/v53-halo-8b-s17/v5_evals_trimmed/"
+  - "runs/v53-halo-8b-s17/train_log.json"
+  - "runs/v53-halo-8b-s17/run.log"
 
 agents:
   - name: "Factory Droid"

@@ -81,7 +81,7 @@ Running the same command on the pinned `Qwen/Qwen3-8B-Base` revision scores the 
 
 ## Third-party materials
 
-White Circle Halo 1.3.1 (training framework); `Qwen/Qwen3-8B-Base` (Qwen team, Apache-2.0); RAID (Dugan et al., ACL 2024, MIT) for evaluation data and baseline comparisons; Hugging Face Transformers, PEFT, Gradio, and Spaces; and the human training sources plus eleven generating models listed in `competition/submission.yaml`. Each asset retains its original license.
+White Circle Halo 1.3.1 (training framework); MELD v2 (`arXiv:2605.06903`) for the multi-anchor style-space, Top-Quantile Mean pooling, and format-consistency head design adapted into `MeldV2Head`; `Qwen/Qwen3-8B-Base` (Qwen team, Apache-2.0); RAID (Dugan et al., ACL 2024, MIT) for evaluation data and baseline comparisons; Hugging Face Transformers, PEFT, Gradio, and Spaces; and the human training sources plus eleven generating models listed in `competition/submission.yaml`. Each asset retains its original license.
 
 ## Platforms used
 
